@@ -13,6 +13,7 @@
 ## Database
 
 - postgresql
+- standardで運用([参考](https://devcenter.heroku.com/articles/upgrading-heroku-postgres-databases#upgrade-with-pg-copy-default))
 
 ## Cache
 
